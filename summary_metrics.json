@@ -1,0 +1,23 @@
+{
+  "raw_order_rows": 340249,
+  "duplicate_rows_removed": 3702,
+  "utc_stamped_rows": 102224,
+  "test_orders_excluded": 900,
+  "clean_delivered_orders_all_16_weeks": 316981,
+  "delivered_since_launch": 173726,
+  "night_orders_since_launch": 29343,
+  "day_orders_since_launch": 144383,
+  "night_order_share_pct": 16.890390615106547,
+  "night_aov_inr": 475.07597246362,
+  "day_aov_inr": 575.3007707278557,
+  "night_ontime_pct": 80.31216985311659,
+  "day_ontime_pct": 66.58401612378188,
+  "night_contribution_margin_per_order": -24.36332519510616,
+  "day_contribution_margin_per_order": 94.88292634312903,
+  "night_repeat_rate_pct": 85.71587867975022,
+  "night_refund_rate_pct": 2.7187524107068235,
+  "day_refund_rate_pct": 1.8103980846462955,
+  "night_store_nights": 896,
+  "zero_order_store_nights": 0,
+  "night_store_cost_total_inr": 2060800.0
+}
