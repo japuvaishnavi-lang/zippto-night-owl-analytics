@@ -1,0 +1,1 @@
+pandas>=2.2\nnumpy>=1.26\nscipy>=1.12\nstreamlit>=1.35\nplotly>=5.20\nnbformat>=5.10\nduckdb>=1.0\nreportlab>=4.0\n

@@ -1,0 +1,7 @@
+Issue,Evidence,Severity,Treatment
+Duplicate order IDs,"3,702 excess rows",High,"Deduplicate by order_id; 1,133 exact duplicates, remaining cross-system mirror records"
+Test orders,900 unique rows after de-duplication,Medium,Exclude before business KPI analysis
+City spelling variants,"102,359 raw rows use noncanonical labels/casing/spacing",Medium,"Normalize to Bengaluru, Mumbai, Gurugram, Hyderabad"
+UTC timestamps,"102,224 rows stamped with Z",High,Convert legacy_pos UTC timestamps to IST; app timestamps are already IST
+Refund rows,"10,005 unique refund rows; all matched to a delivered parent order",High,Keep refunds separate as negative GMV adjustments linked by parent order_id
+Missing delivery minutes,"18,921 raw rows",Low,Expected for non-delivered statuses; delivered records are checked separately
